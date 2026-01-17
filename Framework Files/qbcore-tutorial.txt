@@ -1,0 +1,13 @@
+How to Install to QB-Core Framework:
+
+=========================================================
+NOTICE: THIS REPLACES ALL VEHICLES WITH THE ONES IN HERE.
+=========================================================
+
+1.) Go to your resources folder
+2.) Go to [qb]/qb-core/shared
+3.) Delete vehicles.lua
+4.) Drag vehicles.lua into it
+5.) Restart your Server
+
+You should now have all of the vehicles in this pack, in QB-Core. Test it in the /admin menu.
